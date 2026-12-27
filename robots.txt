@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cisseis-buying-info.onrender.com/sitemap.xml
